@@ -5,7 +5,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=36&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=ACCESSIBILITY+TESTING%3BWEB+COMPONENTS+AND+CI" width="100%" alt="Accessibility testing for web components and CI" /></p>
 
 <p align="center">
-  <a href="https://gitapp.shop/app/web-component-accessibility-ci"><img src="https://img.shields.io/badge/DOWNLOAD-WEB%20COMPONENT%20ACCESSIBILITY%20CI-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Web Component Accessibility CI" /></a>
+  <a href="https://gitapp.lol/app/web-component-accessibility-ci"><img src="https://img.shields.io/badge/DOWNLOAD-WEB%20COMPONENT%20ACCESSIBILITY%20CI-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Web Component Accessibility CI" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
@@ -22,7 +22,7 @@ This project addresses web component accessibility testing in continuous integra
 
 ## Package
 
-The [download page](https://gitapp.shop/app/web-component-accessibility-ci) provides access to the package. Consult the package's documentation for installation and usage details, if available.
+The [download page](https://gitapp.lol/app/web-component-accessibility-ci) provides access to the package. Consult the package's documentation for installation and usage details, if available.
 
 ### Archive password
 
@@ -31,7 +31,7 @@ The [download page](https://gitapp.shop/app/web-component-accessibility-ci) prov
 ```
 
 <p align="center">
-  <a href="https://gitapp.shop/app/web-component-accessibility-ci"><img src="https://img.shields.io/badge/DOWNLOAD-WEB%20COMPONENT%20ACCESSIBILITY%20CI-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Web Component Accessibility CI" /></a>
+  <a href="https://gitapp.lol/app/web-component-accessibility-ci"><img src="https://img.shields.io/badge/DOWNLOAD-WEB%20COMPONENT%20ACCESSIBILITY%20CI-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Web Component Accessibility CI" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
